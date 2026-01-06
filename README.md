@@ -2,6 +2,8 @@
 
 A cutting-edge web application designed to help users track fitness activities, monitor vital signs, and receive personalized health recommendations. 🏃‍♂️💪📊
 
+<img width="1757" height="887" alt="image" src="https://github.com/user-attachments/assets/6eb224f0-9814-4c8b-8ae0-ddf967c07305" />
+
 ## 🚀 Quick Start
 
 ### 📋 Prerequisites
